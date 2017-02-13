@@ -33,9 +33,7 @@ TIP: to clean the environment, run `https://admin-advertisement.herokuapp.com/ap
 
 1. As a user, after i update an advertisement, i see the updated entry in the list.
 
-1. As a user, after i create or update an advertisement, i receive websockets response.
-
-1. As a user, when im on the list view and some one creates or updates advertisement, i receive proper websockets informations and see the live changes on my list
+1. As a user, when im on the list view and some one creates or updates an entry, i receive proper websockets informations and see the live changes on my list.
 
 1. As a user, when im on the list view, i can sort the list entries by name, ascending and descending.
 
